@@ -407,8 +407,8 @@ python3 -W error -m unittest discover -s tests
 ```
 
 At the time of writing there are **178 tests**, passing in about 12 seconds on
-Python 3.14 / Arch Linux. CI runs the same suite on Ubuntu with Python 3.9,
-3.11, and 3.13 (`.github/workflows/ci.yml`).
+Python 3.14 / Arch Linux. CI runs the same suite on Ubuntu with Python 3.11,
+3.12, and 3.13 (`.github/workflows/ci.yml`).
 
 What is covered:
 
